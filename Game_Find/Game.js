@@ -244,7 +244,30 @@ if (reversed == null) { reversed = false; }
 }).prototype = getMCSymbolPrototype(lib.mgacorals, new cjs.Rectangle(0,0,457.5,115), null);
 
 
-(lib.Symbol1 = function(mode,startPosition,loop,reversed) {
+(lib.Dahon = function(mode,startPosition,loop,reversed) {
+if (loop == null) { loop = true; }
+if (reversed == null) { reversed = false; }
+	var props = new Object();
+	props.mode = mode;
+	props.startPosition = startPosition;
+	props.labels = {};
+	props.loop = loop;
+	props.reversed = reversed;
+	cjs.MovieClip.apply(this,[props]);
+
+	// Layer_1
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#0E8A41").s().p("AgoE4IAAgDQg9gDg8AAQgDAAgCgCQg1gwBaASQAgAAgbgHQhggagqhLIAAgHQAFgWgFgQQAkAfAVABIAAgNQgigqgQg8IgBgGIAAgGIAAg5IAAgGIAAgGQAigCAEA6IAAAGQAQAkgGg8IgEAAIAAgHIAAhGQAXgkAOAlQACACAAAEQAAApACApIAEAAIAAAmIAAAGIgGAAQAAAcACAdIAEAAQAFA7AhAVIAAgKQgSg7AlALIAAAEQAUA4AhAsQAAAAABABQAAAAABAAQAAAAABAAQABABABAAQgChLgsggIgFgCQAAgDgCgCQgjgpgChKQABAAABAAQAAgBABAAQAAAAAAAAQABAAAAAAQAIgjgMgVIgBgFQgxhXgzhWQAjgGAWAcIADgIQAHgXAWAPQADBSApADIANAFQAjAXgVA2QgBACAAADIgHAAQgFA3AMAhIADgEQAIgNgFgaIAAgHIAAgGQAoAFgNBVQgIA1AagEIADgBQAIgtgLgeIgBgHQgQhagChqQgBAAgBAAQgBAAAAAAQgBAAAAgBQgBAAAAAAQgbgjAAg7QAngpAGBPQADAcAPgPQARg9AdguQAAgBAAAAQABAAAAgBQABAAABAAQAAAAABAAQATBkg3BWIgBAFIgGAAQAAApADAqIADAAQAeANAQhEQAMgzAIg8QAGg5ASgsQABgDAEgEQAjAdgaA7QgUAwAEArQAXgpAdgiQACgCADAAQABBWg+A5QgUASgIAeIgDABQgEARgMAHIAAAGQALgBgEAOIAAAGQAGgZALgTIACgGIAFABQABACAAADQAAAZADAZIADAAQAbgbAOgpQAAAAAAAAQABgBAAAAQABAAAAAAQABAAABAAQgJg7AigOIAAADIAAAzIAAAHIAAAGQgUBagrBEQAGA+Aug9QAmgwAFhPIAEgBQAIgqgMgbIAAgHIAAgZQAEhAAgAKQACAAAAAJIAAAUIgGAAQgCA6AOguIABgGQAAgGADgFQAMgPADAPQAMA6gZA5QglBVAGBAQAHgJADgKQAShAAqglIABAGQAOBEgiA1QgDAAgCABQgUAIgNAQQhSAHgtAsQgkAiAKARQAigEARgVQAyg6BHgGIgBAGQgRAhghASQgDAAgCACQgdAWA1gFQAAABAAAAQAAABAAABQAAAAgBABQAAAAAAABQhYA7h4AAIgTAAgAAECfIAAAHQALgogFg4IAAgGIgGAAIAABfgAAkCTIAAAGIADgBQAIgxgLghIAABNg");
+	this.shape.setTransform(26.3292,31.1931);
+
+	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+
+	this._renderFirstFrame();
+
+}).prototype = getMCSymbolPrototype(lib.Dahon, new cjs.Rectangle(0,0,52.7,62.4), null);
+
+
+(lib.isda = function(mode,startPosition,loop,reversed) {
 if (loop == null) { loop = true; }
 if (reversed == null) { reversed = false; }
 	var props = new Object();
@@ -272,7 +295,7 @@ if (reversed == null) { reversed = false; }
 
 	this._renderFirstFrame();
 
-}).prototype = getMCSymbolPrototype(lib.Symbol1, new cjs.Rectangle(-169.1,-124.2,338.2,248.5), null);
+}).prototype = getMCSymbolPrototype(lib.isda, new cjs.Rectangle(-169.1,-124.2,338.2,248.5), null);
 
 
 // stage content:
@@ -307,13 +330,10 @@ if (reversed == null) { reversed = false; }
 		4. Because the animation uses an Tick event, it progresses only when the playhead moves to a new frame. The speed of the animation is also affected by the document frame rate.
 		*/
 		
-		this.addEventListener("tick", fl_AnimateHorizontally_2.bind(this));
+		this.addEventListener("tick", swim.bind(this));
 		
-		function fl_AnimateHorizontally_2()
-		{
-			while(true){
-				this.isda1.x+=10;
-			}
+		function swim() {
+			this.isda1.x += 10;
 		}
 	}
 
@@ -321,76 +341,75 @@ if (reversed == null) { reversed = false; }
 	this.timeline.addTween(cjs.Tween.get(this).call(this.frame_0).wait(1));
 
 	// Leafs
-	this.shape = new cjs.Shape();
-	this.shape.graphics.f("#0E8A41").s().p("AgoE4IAAgDQg9gDg8AAQgDAAgCgCQg1gwBaASQAgAAgbgHQhggagqhLIAAgHQAFgWgFgQQAkAfAVABIAAgNQgigqgQg8IgBgGIAAgGIAAg5IAAgGIAAgGQAigCAEA6IAAAGQAQAkgGg8IgEAAIAAgHIAAhGQAXgkAOAlQACACAAAEQAAApACApIAEAAIAAAmIAAAGIgGAAQAAAcACAdIAEAAQAFA7AhAVIAAgKQgSg7AlALIAAAEQAUA4AhAsQAAAAABABQAAAAABAAQAAAAABAAQABABABAAQgChLgsggIgFgCQAAgDgCgCQgjgpgChKQABAAABAAQAAgBABAAQAAAAAAAAQABAAAAAAQAIgjgMgVIgBgFQgxhXgzhWQAjgGAWAcIADgIQAHgXAWAPQADBSApADIANAFQAjAXgVA2QgBACAAADIgHAAQgFA3AMAhIADgEQAIgNgFgaIAAgHIAAgGQAoAFgNBVQgIA1AagEIADgBQAIgtgLgeIgBgHQgQhagChqQgBAAgBAAQgBAAAAAAQgBAAAAgBQgBAAAAAAQgbgjAAg7QAngpAGBPQADAcAPgPQARg9AdguQAAgBAAAAQABAAAAgBQABAAABAAQAAAAABAAQATBkg3BWIgBAFIgGAAQAAApADAqIADAAQAeANAQhEQAMgzAIg8QAGg5ASgsQABgDAEgEQAjAdgaA7QgUAwAEArQAXgpAdgiQACgCADAAQABBWg+A5QgUASgIAeIgDABQgEARgMAHIAAAGQALgBgEAOIAAAGQAGgZALgTIACgGIAFABQABACAAADQAAAZADAZIADAAQAbgbAOgpQAAAAAAAAQABgBAAAAQABAAAAAAQABAAABAAQgJg7AigOIAAADIAAAzIAAAHIAAAGQgUBagrBEQAGA+Aug9QAmgwAFhPIAEgBQAIgqgMgbIAAgHIAAgZQAEhAAgAKQACAAAAAJIAAAUIgGAAQgCA6AOguIABgGQAAgGADgFQAMgPADAPQAMA6gZA5QglBVAGBAQAHgJADgKQAShAAqglIABAGQAOBEgiA1QgDAAgCABQgUAIgNAQQhSAHgtAsQgkAiAKARQAigEARgVQAyg6BHgGIgBAGQgRAhghASQgDAAgCACQgdAWA1gFQAAABAAAAQAAABAAABQAAAAgBABQAAAAAAABQhYA7h4AAIgTAAgAAECfIAAAHQALgogFg4IAAgGIgGAAIAABfgAAkCTIAAAGIADgBQAIgxgLghIAABNg");
-	this.shape.setTransform(225.9792,365.9431);
+	this.instance = new lib.Dahon();
+	this.instance.setTransform(226.95,362.95,1,1,0,0,0,26.3,31.2);
 
-	this.timeline.addTween(cjs.Tween.get(this.shape).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance).wait(1));
 
 	// Corals
-	this.instance = new lib.mgacorals();
-	this.instance.setTransform(298.1,342.5,1,1,0,0,0,228.7,57.5);
+	this.instance_1 = new lib.mgacorals();
+	this.instance_1.setTransform(299.1,339.5,1,1,0,0,0,228.7,57.5);
 
-	this.shape_1 = new cjs.Shape();
-	this.shape_1.graphics.f("#33BBD0").s().p("AhtBcQAkgLAPghIAAgBQgXgBgLAMIgBABIgCgBIgBgBIABgCQAOgNAZgBIABgCIAjgcIgBAAQgggBgVAJIAAABQgWAbgpAHIgCABQgKACAAgGQAcgDATgMIABgBIACgBQASgLgWAEIAAACIgDAAQgXAGgcADIAAAAQgFAAABgGIACAAIAAgBIACAAIAWgCIAAAAIBKgRQAFgCADgDIAjAAIACAAQAQADATAAIACABQADAEAHABIAAAAQAkABAcgHIADAGIgVADQgZACgJAQIAAABQAdgHAegEIACAFQgHAAgIADIgGAHQgJAPgBgKIAAgDQAEgJgWAIIgDAAQgJAAgEgFIgBACQgSAJgYAEQAAgBAAAAQAAAAAAgBQAAAAAAAAQABAAAAAAQALgIARgCIAAgCQASgJgCgJIgCAAQg2ANgbApIgBAAQgKACgMgBQgMAGgJAIQgHAFgHAAQgFAAgEgDgAgMANQgNAMgPAKIAAACQgGARgKAMIgBABQAAAAgBAAQAAAAAAAAQgBABAAAAQAAAAAAABQAAAGAJgDIAAgCIACAAQARgPANgUIACAAQATgGAQgKIgCAAQgLgGgQAAIgCAAgAg1ArIAAACQAIgFgCAAIgGADgAhXATIAAABIAJgEIgJADgACDAYIARgBIAAgBIgNgFIAHgMQAWAGAYAEIACAAIACAAIgEAKIgUAAIgCAAQgOAEgSAAIgBABIgHAIIAFgOgACUAQQAEADAMAAIACAAQgBgGgGAAQgEAAgHADgAB4AHQgKgGgHgLIABAAIAAAAIABACIAYAJIgGAGIgBAAIAAABIgCgBgAiRAHIAAgCIAUgJIACAAIAegBIAAgBQAJABAFgFIABAAIAEgEIAAgCQABAAAAAAQAAAAABAAQAAAAAAgBQAAAAAAAAIATgPIgDAAQgPAEgUAAQAAAFAEABIACAAIgBACIgBAAQgMgGgMAFQgfANghgGIAOgEIACAAIASgBIAAgBQAjgEgXgPIAAgCIgWgBIgCAAQgSgFgQgHIAAgBQgDgCgBgDIAGAAIACAAQANAGAPAEIACAAQAHAEAMgCIABgCQALgCAHgFIACAAIAdAAIADAAIADAAIADAAQAuAMAoASIAHAFQAPAPAegBIACAAQgTgFgNgKQgRgNgHgMIARAKQAaAPAWARIADAAQALACAIAEQgDAHgDgIIAAABIADAGQgJgHgQgBIgBAAIAAgBIg2gBIAAACQgLABgJgCQgUgDgXABQggABgeAHIgBAAIgWAAIAAACIgCAAQgEgBgCADIgCAAgAgogMIACAAQAjAMAigKIgBgBQgVgXgtAAIAAACQgSAFgLALIgDAAQAJAHARgDIACAAgAh9gsIAAACQAlAOA2gMIAAgBQghgPgnACIgBAAQgIAGgKAEgABfgEQgmgWgigZQgfgIgmgDQgggCgVgSIgCAAIgBAAIgPgCIgBgBIgTAAIAAABIgCAAQgRAAgNAFIgCAAQgJABgFgEIABAAQABAAAAgBQAAAAAAAAQAAAAAAAAQAAgBAAAAQAHgEALgBIAAAAIAYgCIAAgBQASgCAUAAIACAAIALAGIADAAQAGAGAKAEIACAAQAmAOAwAEQAQACAMAHQAXAUAZASIACABQgBgMgEgQIAAAAQAJAJAEAQIgBAAQgDAFgCAHIAAAAIgCgBgAAogpIABABQACgLgQgDIANANgAiBhZQACADAGgBQAGgBADgCQABgBAAAAQAAAAAAAAQAAgBAAAAQgBAAgBAAIgQADg");
-	this.shape_1.setTransform(138.9125,338.7985);
+	this.shape = new cjs.Shape();
+	this.shape.graphics.f("#33BBD0").s().p("AhtBcQAkgLAPghIAAgBQgXgBgLAMIgBABIgCgBIgBgBIABgCQAOgNAZgBIABgCIAjgcIgBAAQgggBgVAJIAAABQgWAbgpAHIgCABQgKACAAgGQAcgDATgMIABgBIACgBQASgLgWAEIAAACIgDAAQgXAGgcADIAAAAQgFAAABgGIACAAIAAgBIACAAQALAAALgCIAAAAIBKgRQAFgCADgDIAjAAIACAAQAQADATAAIACABQADAEAHABIAAAAQAkABAcgHIADAGIgVADQgZACgJAQIAAABQAdgHAegEIACAGQgIAAgHACIgGAHQgJAPgBgKIAAgDQAEgJgWAIIgDAAQgJAAgEgFIgBACQgSAJgYAEQAAgBAAAAQAAAAAAgBQAAAAAAAAQABAAAAAAQALgIARgCIAAgCQASgJgCgJIgCAAQg2ANgbApIgBAAQgKACgMgBQgMAGgJAIQgIAFgGAAQgFAAgEgDgAgMANQgNAMgPAKIAAACQgGARgKAMIgBABQgBAAAAAAQAAAAAAAAQgBABAAAAQAAAAAAABQAAAGAJgDIAAgCIACAAQARgPANgUIACAAQATgGAQgKIgCAAQgLgGgQAAIgCAAgAg1ArIAAACQAIgFgCAAIgGADgAhXATIAAABIAIgEIgIADgACDAYIARgBIAAgBIgNgFQADgHAEgFQAWAGAYAEIACAAIACAAIgEALIgUgBIgCAAQgOAEgSAAIgBABIgHAIIAFgOgACUAQQAEADAMAAIACAAQgBgGgGAAQgEAAgHADgAB4AHQgKgGgHgLIABAAIAAAAIABACIAYAJIgGAGIgBAAIAAABIgCgBgAiRAHIAAgCIAUgJIACAAIAegBIAAgBQAJABAFgFIABAAIAEgEIAAgCQABAAAAAAQAAAAAAAAQABAAAAgBQAAAAAAAAIATgPIgDAAQgPAEgUAAQAAAFAEABIACAAIgBACIgBAAQgMgGgMAFQgfANghgGIAOgEIACAAIASgBIAAgBQAjgEgXgPIAAgCIgWgBIgCAAQgSgFgQgHIAAgBQgDgCgBgDIAGAAIACAAQANAGAPAEIACAAQAHAEAMgCIABgCQALgCAHgFIACAAIAdAAIADAAIADAAIADAAQAuAMAoASIAHAFQAPAPAegBIACAAQgTgFgNgKQgRgNgHgMIARAKQAaAPAWARIADAAQAKACAJAEQgDAHgDgIIAAABIADAGQgJgHgQgBIgBAAIAAgBIg2gBIAAACQgLABgJgCQgUgDgXABQggABgeAHIgBAAIgWAAIAAACIgCAAQgEgBgCADIgCAAgAgogMIACAAQAjAMAigKIgBgBQgVgXgtAAIAAACQgSAFgLALIgDAAQAJAHARgDIACAAgAh9gsIAAACQAlAOA2gMIAAgBQghgPgnACIgBAAQgIAGgKAEgABfgEQgmgWgigZQgfgIgmgDQgggCgVgSIgCAAIgBAAIgPgCIgBgBIgTAAIAAABIgCAAQgRAAgNAFIgCAAQgJABgFgEIABAAQAAAAABgBQAAAAAAAAQAAAAAAAAQAAgBAAAAQAHgEALgBIAAAAIAYgCIAAgBQASgCAUAAIACAAIALAGIADAAQAGAGAKAEIACAAQAmAOAwAEQAQACAMAHQAXAUAZASIACABQgBgMgEgQIAAAAQAJAKAEAPIgBAAQgDAFgCAHIAAAAIgCgBgAAogpIABABQACgLgQgDIANANgAiBhZQACADAGgBQAGgBADgCQABgBAAAAQAAAAAAAAQAAgBgBAAQAAAAgBAAIgQADg");
+	this.shape.setTransform(139.925,335.7985);
 
-	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape_1},{t:this.instance}]}).wait(1));
+	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.shape},{t:this.instance_1}]}).wait(1));
 
 	// layer_ng_isda
-	this.isda1 = new lib.Symbol1();
+	this.isda1 = new lib.isda();
 	this.isda1.name = "isda1";
-	this.isda1.setTransform(316.8,218.85);
+	this.isda1.setTransform(733,245.05);
 
 	this.timeline.addTween(cjs.Tween.get(this.isda1).wait(1));
 
 	// Mermaid
 	this.sirena6 = new lib.Sirena5();
 	this.sirena6.name = "sirena6";
-	this.sirena6.setTransform(273.45,98.7,1,1,0,0,0,32.8,31.9);
+	this.sirena6.setTransform(274.45,95.7,1,1,0,0,0,32.8,31.9);
 
 	this.sirena5 = new lib.Sirena4();
 	this.sirena5.name = "sirena5";
-	this.sirena5.setTransform(514.5,93.45,1,1,0,0,0,14.9,17.5);
+	this.sirena5.setTransform(515.5,90.45,1,1,0,0,0,14.9,17.5);
 
 	this.Sirena4 = new lib.Sirena3();
 	this.Sirena4.name = "Sirena4";
-	this.Sirena4.setTransform(43.95,55.15,1,1,0,0,0,19.7,36.6);
+	this.Sirena4.setTransform(44.95,52.15,1,1,0,0,0,19.7,36.6);
 
 	this.sirena3 = new lib.Sirena2();
 	this.sirena3.name = "sirena3";
-	this.sirena3.setTransform(146.05,116.5,1,1,0,0,0,16.1,17.5);
+	this.sirena3.setTransform(147.05,113.5,1,1,0,0,0,16.1,17.5);
 
 	this.sirena2 = new lib.Sirena1();
 	this.sirena2.name = "sirena2";
-	this.sirena2.setTransform(300.05,227.05,1,1,0,0,0,21.3,34.4);
+	this.sirena2.setTransform(301.05,224.05,1,1,0,0,0,21.3,34.4);
 
 	this.sirena1 = new lib.Sirena();
 	this.sirena1.name = "sirena1";
-	this.sirena1.setTransform(128.85,325.4,1,1,0,0,0,20.9,14.9);
+	this.sirena1.setTransform(129.85,322.4,1,1,0,0,0,20.9,14.9);
 
 	this.timeline.addTween(cjs.Tween.get({}).to({state:[{t:this.sirena1},{t:this.sirena2},{t:this.sirena3},{t:this.Sirena4},{t:this.sirena5},{t:this.sirena6}]}).wait(1));
 
-	// background
-	this.instance_1 = new lib.bg();
-	this.instance_1.setTransform(0,1,0.4295,0.5485);
+	// Background
+	this.instance_2 = new lib.bg();
+	this.instance_2.setTransform(0,0,0.4343,0.5461);
 
-	this.timeline.addTween(cjs.Tween.get(this.instance_1).wait(1));
+	this.timeline.addTween(cjs.Tween.get(this.instance_2).wait(1));
 
 	this._renderFirstFrame();
 
 }).prototype = p = new lib.AnMovieClip();
-p.nominalBounds = new cjs.Rectangle(275,201,274.79999999999995,199);
+p.nominalBounds = new cjs.Rectangle(275.5,198.5,626.6,198.5);
 // library properties:
 lib.properties = {
 	id: '7BA2B981EBCB39418CFD593C44505243',
-	width: 550,
-	height: 400,
+	width: 551,
+	height: 397,
 	fps: 24,
-	color: "#FFFFFF",
+	color: "#666666",
 	opacity: 1.00,
 	manifest: [
-		{src:"images/Game_atlas_1.png?1707645612719", id:"Game_atlas_1"}
+		{src:"images/Game_atlas_1.png?1707650601792", id:"Game_atlas_1"}
 	],
 	preloads: []
 };
