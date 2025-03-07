@@ -11,13 +11,14 @@ const app = () => {
       <Main />
     </View>
   );
-}
+};
 
 const style = StyleSheet.create({
   main: {
+    backgroundColor: "white",
     width: "100%",
-    height: "100%"
-  }
-})
+    height: "100%",
+  },
+});
 
 export default app;
